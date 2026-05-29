@@ -1,0 +1,26 @@
+{
+    "project_root": "C:\\Users\\Yuan-Shuo.Liu\\Desktop\\tmflow_param_optimizer",
+    "dataset_dir": "C:\\Users\\Yuan-Shuo.Liu\\Desktop\\tmflow_param_optimizer\\dataset_all_image",
+    "output_dir": "C:\\Users\\Yuan-Shuo.Liu\\Desktop\\tmflow_param_optimizer\\outputs",
+    "data_format": "single_folder_multiple_images",
+    "n_trials": 5,
+    "sampler_type": "random",
+    "random_seed": 42,
+    "param_ranges": {
+        "gamma": [
+            0.75,
+            1.35
+        ],
+        "clahe_clip_limit": [
+            1.0,
+            3.0
+        ],
+        "sharpen_amount": [
+            0.0,
+            1.0
+        ]
+    },
+    "baseline_mode": "raw_image",
+    "score_min": 0.0,
+    "score_max": 1.0
+}
